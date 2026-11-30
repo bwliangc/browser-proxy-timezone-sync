@@ -4,6 +4,9 @@
 
 插件主要影响网页 JavaScript 能读取到的时间和时区，例如 `Date`、`Intl.DateTimeFormat`、`getTimezoneOffset()` 等，不会修改操作系统时间或 Chrome 浏览器本身的系统时间。
 
+## 扩展安装
+[点击Chrome插件安装](https://chromewebstore.google.com/detail/fmpghfhpdbgmlhakaiipdapklmonomhf?utm_source=item-share-cb)
+
 ## 功能
 
 - 根据代理出口 IP 自动识别时区
